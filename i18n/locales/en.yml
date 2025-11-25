@@ -1,0 +1,5 @@
+navbarItem:
+  home: 'Home'
+  product: 'Product'
+  calculate: 'Calculator Brew'
+  notes: 'Notes'

@@ -1,0 +1,5 @@
+navbarItem:
+  home: 'Beranda'
+  product: 'Produk'
+  calculate: 'Kalkulator Brew'
+  notes: 'Catatan'
